@@ -1,0 +1,1509 @@
+{
+ "restaurant": "Taco Comet Diner",
+ "currency": "$",
+ "format": "inline",
+ "settings": {
+  "budget": 25.0,
+  "budget_is": "per person",
+  "budget_total": 25.0,
+  "people": 1,
+  "tax_pct": 9.0,
+  "tip_pct": 18.0,
+  "tip_on": "pre-tax subtotal",
+  "tip_note": null,
+  "diets": [
+   {
+    "key": "vegetarian",
+    "label": "vegetarian",
+    "term": "meat",
+    "allergy": false
+   }
+  ],
+  "exclude": [],
+  "want": [],
+  "cleared": []
+ },
+ "max_subtotal": 19.69,
+ "max_subtotal_per_person": 19.69,
+ "sections": [
+  {
+   "name": "Breakfast",
+   "kind": "main",
+   "note": "served all day",
+   "items": 4,
+   "median": 11.38
+  },
+  {
+   "name": "Tacos",
+   "kind": "main",
+   "note": "2 per order, sides not included",
+   "items": 6,
+   "median": 9.38
+  },
+  {
+   "name": "Plates",
+   "kind": "main",
+   "note": "served with rice & beans",
+   "items": 7,
+   "median": 16.73
+  },
+  {
+   "name": "Sides",
+   "kind": "side",
+   "note": null,
+   "items": 5,
+   "median": 4.0
+  },
+  {
+   "name": "Drinks",
+   "kind": "drink",
+   "note": null,
+   "items": 5,
+   "median": 3.75
+  }
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "Breakfast",
+   "kind": "main",
+   "name": "Huevos Rancheros",
+   "price": 11.5,
+   "price_text": "11.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "two fried eggs, refried beans, ranchero sauce, queso fresco, corn tortillas",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 11.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "ASK",
+     "why": [
+      "refried beans"
+     ],
+     "trigger": true,
+     "questions": [
+      "Are the refried beans vegetarian, or made with lard?"
+     ],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": -0.5
+  },
+  {
+   "id": "i2",
+   "section": "Breakfast",
+   "kind": "main",
+   "name": "Chorizo Breakfast Burrito",
+   "price": 12.75,
+   "price_text": "12.75",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "chorizo, scrambled eggs, potatoes, cheese, salsa roja",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 11.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "chorizo"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i3",
+   "section": "Breakfast",
+   "kind": "main",
+   "name": "Veggie Breakfast Burrito",
+   "price": 11.25,
+   "price_text": "11.25",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [
+    {
+     "label": "bacon",
+     "price": 3.0,
+     "no_for": [
+      "vegetarian"
+     ]
+    }
+   ],
+   "desc": "scrambled eggs, potatoes, peppers, onions, cheese, salsa verde.",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 11.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i4",
+   "section": "Breakfast",
+   "kind": "main",
+   "name": "Short Stack Pancakes",
+   "price": 8.5,
+   "price_text": "8.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "three buttermilk pancakes, maple butter",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 11.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i5",
+   "section": "Tacos",
+   "kind": "main",
+   "name": "Carnitas",
+   "price": 9.5,
+   "price_text": "9.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "slow-braised pork, onion, cilantro",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": true,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 9.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "carnitas",
+      "pork"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i6",
+   "section": "Tacos",
+   "kind": "main",
+   "name": "Pollo Asado",
+   "price": 9.25,
+   "price_text": "9.25",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "grilled chicken, pico de gallo, crema",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": true,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 9.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "chicken",
+      "pollo"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i7",
+   "section": "Tacos",
+   "kind": "main",
+   "name": "Baja Fish",
+   "price": 10.75,
+   "price_text": "10.75",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "beer-battered cod, cabbage slaw, chipotle mayo",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": true,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 9.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "cod",
+      "fish"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i8",
+   "section": "Tacos",
+   "kind": "main",
+   "name": "Shrimp Diablo",
+   "price": 12.5,
+   "price_text": "12.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "spicy shrimp, habanero salsa, cabbage",
+   "tags": [
+    "spicy"
+   ],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": true,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 9.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "shrimp"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i9",
+   "section": "Tacos",
+   "kind": "main",
+   "name": "Mushroom & Poblano",
+   "price": 9.0,
+   "price_text": "9.00",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "roasted mushrooms, poblano rajas, queso fresco, salsa verde",
+   "tags": [
+    "★",
+    "Staff pick",
+    "V"
+   ],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": true,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": true,
+   "popular": true,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 9.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [
+      "the menu marks it"
+     ],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 5.5
+  },
+  {
+   "id": "i10",
+   "section": "Tacos",
+   "kind": "main",
+   "name": "Crispy Potato",
+   "price": 8.25,
+   "price_text": "8.25",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "potato, cotija, crema, pickled onion",
+   "tags": [
+    "V"
+   ],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": true,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 9.38,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [
+      "the menu marks it"
+     ],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i11",
+   "section": "Plates",
+   "kind": "main",
+   "name": "Comet Combo Plate",
+   "price": 15.95,
+   "price_text": "15.95",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "two tacos of your choice, chips & salsa",
+   "tags": [
+    "★",
+    "House favorite"
+   ],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": true,
+   "signature": true,
+   "popular": true,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 16.73,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "ASK",
+     "why": [
+      "beans",
+      "rice",
+      "your choice"
+     ],
+     "trigger": true,
+     "questions": [
+      "Which fillings are vegetarian?",
+      "Are the beans vegetarian, or cooked with lard or meat?"
+     ],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": 5.0
+  },
+  {
+   "id": "i12",
+   "section": "Plates",
+   "kind": "main",
+   "name": "Carne Asada Plate",
+   "price": 18.5,
+   "price_text": "18.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "grilled steak, guacamole, flour tortillas",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": true,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 16.73,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "carne asada",
+      "steak"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 1.0
+  },
+  {
+   "id": "i13",
+   "section": "Plates",
+   "kind": "main",
+   "name": "Enchiladas Verdes",
+   "price": 14.25,
+   "price_text": "14.25",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [
+    {
+     "label": "chicken",
+     "price": 2.5,
+     "no_for": [
+      "vegetarian"
+     ]
+    }
+   ],
+   "desc": "cheese enchiladas, tomatillo sauce, crema.",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": true,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 16.73,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "ASK",
+     "why": [
+      "beans",
+      "rice"
+     ],
+     "trigger": true,
+     "questions": [
+      "Are the beans vegetarian, or cooked with lard or meat?"
+     ],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i14",
+   "section": "Plates",
+   "kind": "main",
+   "name": "Veggie Fajita Plate",
+   "price": 15.5,
+   "price_text": "15.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "peppers, onions, zucchini, mushrooms, tortillas, guacamole",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": true,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 16.73,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "ASK",
+     "why": [
+      "beans",
+      "rice"
+     ],
+     "trigger": true,
+     "questions": [
+      "Are the beans vegetarian, or cooked with lard or meat?"
+     ],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i15",
+   "section": "Plates",
+   "kind": "main",
+   "name": "Surf & Turf Fajitas",
+   "price": 32.0,
+   "price_text": "32.00",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "steak and shrimp, peppers, onions, tortillas",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": true,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 16.73,
+   "pricey": true,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "shrimp",
+      "steak"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": -1.0
+  },
+  {
+   "id": "i16",
+   "section": "Plates",
+   "kind": "main",
+   "name": "Seafood Molcajete",
+   "price": null,
+   "price_text": "MP",
+   "market_price": true,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "shrimp, scallops, octopus, nopales, molcajete sauce (serves 2-3)",
+   "tags": [
+    "for the table"
+   ],
+   "alcohol": false,
+   "sharing": true,
+   "serves": 2,
+   "serves_text": "2-3",
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": true,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 16.73,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "octopus",
+      "scallop",
+      "seafood",
+      "shrimp"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 1.0
+  },
+  {
+   "id": "i17",
+   "section": "Plates",
+   "kind": "main",
+   "name": "Taco Meal Deal",
+   "price": 17.5,
+   "price_text": "17.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "carnitas tacos with chips & salsa and a mexican coke",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": true,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 16.73,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "carnitas"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 1.0
+  },
+  {
+   "id": "i18",
+   "section": "Sides",
+   "kind": "side",
+   "name": "Chips & Salsa",
+   "price": 4.0,
+   "price_text": "4.00",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 4.0,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i19",
+   "section": "Sides",
+   "kind": "side",
+   "name": "Guacamole",
+   "price": 5.0,
+   "price_text": "S/L 5/9",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [
+    {
+     "label": "S",
+     "price": 5.0
+    },
+    {
+     "label": "L",
+     "price": 9.0
+    }
+   ],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 4.0,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i20",
+   "section": "Sides",
+   "kind": "side",
+   "name": "Refried Beans",
+   "price": 3.5,
+   "price_text": "3.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 4.0,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "ASK",
+     "why": [
+      "refried beans"
+     ],
+     "trigger": true,
+     "questions": [
+      "Are the refried beans vegetarian, or made with lard?"
+     ],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i21",
+   "section": "Sides",
+   "kind": "side",
+   "name": "Mexican Rice",
+   "price": 3.5,
+   "price_text": "3.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 4.0,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "ASK",
+     "why": [
+      "mexican rice"
+     ],
+     "trigger": true,
+     "questions": [
+      "Is the rice made with chicken stock?"
+     ],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i22",
+   "section": "Sides",
+   "kind": "side",
+   "name": "Street Corn",
+   "price": 4.75,
+   "price_text": "4.75",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "elote mayo, cotija, chile, lime",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 4.0,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i23",
+   "section": "Drinks",
+   "kind": "drink",
+   "name": "Horchata",
+   "price": 3.75,
+   "price_text": "3.75",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 3.75,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i24",
+   "section": "Drinks",
+   "kind": "drink",
+   "name": "Agua Fresca",
+   "price": 3.75,
+   "price_text": "3.75",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "ask for today's flavor",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 3.75,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i25",
+   "section": "Drinks",
+   "kind": "drink",
+   "name": "Mexican Coke",
+   "price": 3.5,
+   "price_text": "3.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 3.75,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i26",
+   "section": "Drinks",
+   "kind": "drink",
+   "name": "Coffee",
+   "price": 2.75,
+   "price_text": "2.75",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 3.75,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i27",
+   "section": "Drinks",
+   "kind": "drink",
+   "name": "Michelada",
+   "price": 8.0,
+   "price_text": "8.00",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": true,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 3.75,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.0
+  }
+ ],
+ "status_counts": {
+  "SAFE": 12,
+  "ASK": 6,
+  "NO": 9
+ },
+ "pick": {
+  "label": "pick",
+  "name": "Mushroom & Poblano",
+  "item_id": "i9",
+  "lines": [
+   {
+    "item_id": "i9",
+    "name": "Mushroom & Poblano",
+    "qty": 1,
+    "price": 9.0,
+    "line_total": 9.0,
+    "kind": "main",
+    "size": null,
+    "status": "SAFE",
+    "choose": null,
+    "for": "each"
+   },
+   {
+    "item_id": "i18",
+    "name": "Chips & Salsa",
+    "qty": 1,
+    "price": 4.0,
+    "line_total": 4.0,
+    "kind": "side",
+    "size": null,
+    "status": "SAFE",
+    "choose": null,
+    "for": "each"
+   }
+  ],
+  "math": {
+   "subtotal": 13.0,
+   "tax": 1.17,
+   "tip": 2.34,
+   "total": 16.51,
+   "per_person": 16.51,
+   "budget": 25.0,
+   "left": 8.49,
+   "over": 0.0
+  },
+  "over_budget": false,
+  "why": [
+   "marked 'Staff pick' on the menu",
+   "fits every diet with nothing to check",
+   "sides aren't included, so it adds Chips & Salsa",
+   "leaves $8.49 of the budget"
+  ]
+ },
+ "cheapest": {
+  "label": "cheaper",
+  "name": "Crispy Potato",
+  "item_id": "i10",
+  "lines": [
+   {
+    "item_id": "i10",
+    "name": "Crispy Potato",
+    "qty": 1,
+    "price": 8.25,
+    "line_total": 8.25,
+    "kind": "main",
+    "size": null,
+    "status": "SAFE",
+    "choose": null,
+    "for": "each"
+   }
+  ],
+  "math": {
+   "subtotal": 8.25,
+   "tax": 0.74,
+   "tip": 1.49,
+   "total": 10.48,
+   "per_person": 10.48,
+   "budget": 25.0,
+   "left": 14.52,
+   "over": 0.0
+  },
+  "over_budget": false
+ },
+ "splurge": {
+  "label": "splurge",
+  "name": "Comet Combo Plate",
+  "item_id": "i11",
+  "lines": [
+   {
+    "item_id": "i11",
+    "name": "Comet Combo Plate",
+    "qty": 1,
+    "price": 15.95,
+    "line_total": 15.95,
+    "kind": "main",
+    "size": null,
+    "status": "ASK",
+    "choose": null,
+    "for": "each"
+   }
+  ],
+  "math": {
+   "subtotal": 15.95,
+   "tax": 1.44,
+   "tip": 2.87,
+   "total": 20.26,
+   "per_person": 20.26,
+   "budget": 25.0,
+   "left": 4.74,
+   "over": 0.0
+  },
+  "over_budget": false
+ },
+ "backups": [
+  {
+   "label": "cheaper",
+   "name": "Crispy Potato",
+   "item_id": "i10",
+   "lines": [
+    {
+     "item_id": "i10",
+     "name": "Crispy Potato",
+     "qty": 1,
+     "price": 8.25,
+     "line_total": 8.25,
+     "kind": "main",
+     "size": null,
+     "status": "SAFE",
+     "choose": null,
+     "for": "each"
+    }
+   ],
+   "math": {
+    "subtotal": 8.25,
+    "tax": 0.74,
+    "tip": 1.49,
+    "total": 10.48,
+    "per_person": 10.48,
+    "budget": 25.0,
+    "left": 14.52,
+    "over": 0.0
+   },
+   "over_budget": false
+  },
+  {
+   "label": "splurge",
+   "name": "Comet Combo Plate",
+   "item_id": "i11",
+   "lines": [
+    {
+     "item_id": "i11",
+     "name": "Comet Combo Plate",
+     "qty": 1,
+     "price": 15.95,
+     "line_total": 15.95,
+     "kind": "main",
+     "size": null,
+     "status": "ASK",
+     "choose": null,
+     "for": "each"
+    }
+   ],
+   "math": {
+    "subtotal": 15.95,
+    "tax": 1.44,
+    "tip": 2.87,
+    "total": 20.26,
+    "per_person": 20.26,
+    "budget": 25.0,
+    "left": 4.74,
+    "over": 0.0
+   },
+   "over_budget": false
+  }
+ ],
+ "nothing_fits": false,
+ "traps": [
+  {
+   "kind": "sides not included",
+   "item": null,
+   "item_id": null,
+   "detail": "Tacos: sides aren't included, so the price is just the tacos.",
+   "key": "sides",
+   "amount": null,
+   "relevant": true,
+   "section": "Tacos"
+  },
+  {
+   "kind": "combo costs more",
+   "item": "Taco Meal Deal",
+   "item_id": "i17",
+   "detail": "Taco Meal Deal is $17.50; ordering Carnitas, Chips & Salsa, Mexican Coke separately is $17.00 ($0.50 less).",
+   "key": "Taco Meal Deal",
+   "amount": 17.5,
+   "relevant": false,
+   "parts_sum": 17.0,
+   "diff": 0.5,
+   "parts": [
+    "Carnitas",
+    "Chips & Salsa",
+    "Mexican Coke"
+   ]
+  },
+  {
+   "kind": "sharing size",
+   "item": "Seafood Molcajete",
+   "item_id": "i16",
+   "detail": "Seafood Molcajete is a sharing size (serves 2-3).",
+   "key": "Seafood Molcajete",
+   "amount": null,
+   "relevant": false,
+   "per_person": null
+  },
+  {
+   "kind": "market price",
+   "item": "Seafood Molcajete",
+   "item_id": "i16",
+   "detail": "Seafood Molcajete is market price: no number on the menu, so ask before you order it.",
+   "key": "Seafood Molcajete",
+   "amount": null,
+   "relevant": false
+  },
+  {
+   "kind": "pricey for its section",
+   "item": "Surf & Turf Fajitas",
+   "item_id": "i15",
+   "detail": "Surf & Turf Fajitas is $32.00, far above the $16.73 typical in Plates.",
+   "key": "Surf & Turf Fajitas",
+   "amount": 32.0,
+   "relevant": false,
+   "median": 16.73
+  },
+  {
+   "kind": "service charge",
+   "item": null,
+   "item_id": null,
+   "detail": "The menu adds 18% gratuity to parties of 6+.",
+   "key": "gratuity",
+   "amount": null,
+   "relevant": false,
+   "pct": 18.0
+  }
+ ],
+ "ask_server": [
+  {
+   "q": "Which do you like better here, the Mushroom & Poblano or the Crispy Potato?",
+   "keys": [],
+   "required": false,
+   "why": "a tie-breaker",
+   "allergy": false
+  }
+ ],
+ "fine_print": {
+  "service_pct": 18.0,
+  "service_party_min": 6,
+  "service_applies": false,
+  "card_fee_pct": null,
+  "cash_only": false,
+  "tax_included": false,
+  "lines": [
+   "18% gratuity added to parties of 6 or more."
+  ]
+ },
+ "notes": [],
+ "warnings": []
+}

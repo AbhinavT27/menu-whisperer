@@ -1,0 +1,942 @@
+{
+ "restaurant": "Pho Lantern Noodle House",
+ "currency": "$",
+ "format": "stacked",
+ "settings": {
+  "budget": 20.0,
+  "budget_is": "per person",
+  "budget_total": 20.0,
+  "people": 1,
+  "tax_pct": 9.0,
+  "tip_pct": 18.0,
+  "tip_on": "pre-tax subtotal",
+  "tip_note": null,
+  "diets": [
+   {
+    "key": "vegetarian",
+    "label": "vegetarian",
+    "term": "meat",
+    "allergy": false
+   },
+   {
+    "key": "low-spice",
+    "label": "not spicy",
+    "term": "spice",
+    "allergy": false
+   }
+  ],
+  "exclude": [],
+  "want": [],
+  "cleared": []
+ },
+ "max_subtotal": 15.74,
+ "max_subtotal_per_person": 15.74,
+ "sections": [
+  {
+   "name": "Popular Items",
+   "kind": "main",
+   "note": null,
+   "items": 3,
+   "median": 13.5
+  },
+  {
+   "name": "Pho",
+   "kind": "main",
+   "note": null,
+   "items": 3,
+   "median": 14.25
+  },
+  {
+   "name": "Rice Plates",
+   "kind": "main",
+   "note": null,
+   "items": 2,
+   "median": 15.5
+  },
+  {
+   "name": "Appetizers",
+   "kind": "starter",
+   "note": null,
+   "items": 3,
+   "median": 7.95
+  },
+  {
+   "name": "Drinks",
+   "kind": "drink",
+   "note": null,
+   "items": 3,
+   "median": 5.1
+  }
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "section": "Popular Items",
+   "kind": "main",
+   "name": "Pho Tai",
+   "price": 14.95,
+   "price_text": "$14.95",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Rare steak, rice noodles, beef broth, basil, bean sprouts",
+   "tags": [
+    "1 Most liked"
+   ],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": true,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 13.5,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "beef",
+      "steak"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 2.0
+  },
+  {
+   "id": "i2",
+   "section": "Popular Items",
+   "kind": "main",
+   "name": "Bun Cha Gio",
+   "price": 13.5,
+   "price_text": "$13.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Rice vermicelli, crispy pork egg rolls, lettuce, nuoc cham",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": true,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 13.5,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "pork"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 2.5
+  },
+  {
+   "id": "i3",
+   "section": "Popular Items",
+   "kind": "main",
+   "name": "Lemongrass Tofu Banh Mi",
+   "price": 9.75,
+   "price_text": "$9.75",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Toasted baguette, lemongrass tofu, pickled carrot, cilantro, jalapeño, vegan mayo",
+   "tags": [
+    "Popular"
+   ],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": true,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 13.5,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [
+      "the menu marks it"
+     ],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "ASK",
+     "why": [
+      "jalapeño"
+     ],
+     "trigger": true,
+     "questions": [
+      "How spicy is the Lemongrass Tofu Banh Mi? Can they leave the jalapeños off?"
+     ],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": 2.0
+  },
+  {
+   "id": "i4",
+   "section": "Pho",
+   "kind": "main",
+   "name": "Pho Ga",
+   "price": 14.25,
+   "price_text": "$14.25",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Chicken broth, shredded chicken, rice noodles",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 14.25,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "chicken"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i5",
+   "section": "Pho",
+   "kind": "main",
+   "name": "Pho Chay",
+   "price": 13.95,
+   "price_text": "$13.95",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Vegetable broth, tofu, mushrooms, bok choy, rice noodles",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 14.25,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "ASK",
+     "why": [
+      "broth",
+      "pho"
+     ],
+     "trigger": true,
+     "questions": [
+      "Is the pho broth vegetarian?",
+      "Is the broth vegetarian?"
+     ],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": -0.5
+  },
+  {
+   "id": "i6",
+   "section": "Pho",
+   "kind": "main",
+   "name": "Pho Dac Biet",
+   "price": 17.5,
+   "price_text": "$17.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Rare steak, brisket, tendon, meatballs",
+   "tags": [
+    "house special"
+   ],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": true,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 14.25,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "brisket",
+      "meatball",
+      "steak"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 3.0
+  },
+  {
+   "id": "i7",
+   "section": "Rice Plates",
+   "kind": "main",
+   "name": "Com Ga Nuong",
+   "price": 15.25,
+   "price_text": "$15.25",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Grilled lemongrass chicken, broken rice, fried egg, pickled veggies",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 15.5,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "chicken"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i8",
+   "section": "Rice Plates",
+   "kind": "main",
+   "name": "Com Suon",
+   "price": 15.75,
+   "price_text": "$15.75",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Grilled pork chop, broken rice, fried egg",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 15.5,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "pork chop"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i9",
+   "section": "Appetizers",
+   "kind": "starter",
+   "name": "Fresh Spring Rolls (2)",
+   "price": 7.5,
+   "price_text": "$7.50",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "Shrimp, pork, vermicelli, lettuce, peanut sauce",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 7.95,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "pork",
+      "shrimp"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i10",
+   "section": "Appetizers",
+   "kind": "starter",
+   "name": "Crispy Egg Rolls (4)",
+   "price": 7.95,
+   "price_text": "$7.95",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 7.95,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "ASK",
+     "why": [
+      "egg roll"
+     ],
+     "trigger": true,
+     "questions": [
+      "Are the egg rolls vegetarian?"
+     ],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "ASK",
+   "rank": 2,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i11",
+   "section": "Appetizers",
+   "kind": "starter",
+   "name": "Garlic Butter Wings",
+   "price": 12.0,
+   "price_text": "$12.00",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 7.95,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "NO",
+     "why": [
+      "wings"
+     ],
+     "trigger": true,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "NO",
+   "rank": 9,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i12",
+   "section": "Drinks",
+   "kind": "drink",
+   "name": "Vietnamese Iced Coffee",
+   "price": 5.25,
+   "price_text": "$5.25",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 5.1,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.0
+  },
+  {
+   "id": "i13",
+   "section": "Drinks",
+   "kind": "drink",
+   "name": "Thai Iced Tea",
+   "price": 4.95,
+   "price_text": "$4.95",
+   "market_price": false,
+   "unreadable": false,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 5.1,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.5
+  },
+  {
+   "id": "i14",
+   "section": "Drinks",
+   "kind": "drink",
+   "name": "Fresh Coconut",
+   "price": null,
+   "price_text": "[?]",
+   "market_price": false,
+   "unreadable": true,
+   "sizes": [],
+   "addons": [],
+   "desc": "",
+   "tags": [],
+   "alcohol": false,
+   "sharing": false,
+   "serves": null,
+   "serves_text": null,
+   "sides_not_included": false,
+   "toppings_extra": false,
+   "includes_sides": false,
+   "signature": false,
+   "popular": false,
+   "excluded": false,
+   "wanted": 0,
+   "section_median": 5.1,
+   "pricey": false,
+   "diet": {
+    "vegetarian": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    },
+    "low-spice": {
+     "status": "SAFE",
+     "why": [],
+     "trigger": false,
+     "questions": [],
+     "choose": null
+    }
+   },
+   "status": "SAFE",
+   "rank": 0,
+   "choose": null,
+   "score": 0.0
+  }
+ ],
+ "status_counts": {
+  "SAFE": 3,
+  "ASK": 3,
+  "NO": 8
+ },
+ "pick": {
+  "label": "pick",
+  "name": "Lemongrass Tofu Banh Mi",
+  "item_id": "i3",
+  "lines": [
+   {
+    "item_id": "i3",
+    "name": "Lemongrass Tofu Banh Mi",
+    "qty": 1,
+    "price": 9.75,
+    "line_total": 9.75,
+    "kind": "main",
+    "size": null,
+    "status": "ASK",
+    "choose": null,
+    "for": "each"
+   }
+  ],
+  "math": {
+   "subtotal": 9.75,
+   "tax": 0.88,
+   "tip": 1.76,
+   "total": 12.39,
+   "per_person": 12.39,
+   "budget": 20.0,
+   "left": 7.61,
+   "over": 0.0
+  },
+  "over_budget": false,
+  "why": [
+   "marked 'Popular' on the menu",
+   "fits if the server confirms one thing",
+   "leaves $7.61 of the budget"
+  ]
+ },
+ "cheapest": null,
+ "splurge": {
+  "label": "splurge",
+  "name": "Pho Chay",
+  "item_id": "i5",
+  "lines": [
+   {
+    "item_id": "i5",
+    "name": "Pho Chay",
+    "qty": 1,
+    "price": 13.95,
+    "line_total": 13.95,
+    "kind": "main",
+    "size": null,
+    "status": "ASK",
+    "choose": null,
+    "for": "each"
+   }
+  ],
+  "math": {
+   "subtotal": 13.95,
+   "tax": 1.26,
+   "tip": 2.51,
+   "total": 17.72,
+   "per_person": 17.72,
+   "budget": 20.0,
+   "left": 2.28,
+   "over": 0.0
+  },
+  "over_budget": false
+ },
+ "backups": [
+  {
+   "label": "splurge",
+   "name": "Pho Chay",
+   "item_id": "i5",
+   "lines": [
+    {
+     "item_id": "i5",
+     "name": "Pho Chay",
+     "qty": 1,
+     "price": 13.95,
+     "line_total": 13.95,
+     "kind": "main",
+     "size": null,
+     "status": "ASK",
+     "choose": null,
+     "for": "each"
+    }
+   ],
+   "math": {
+    "subtotal": 13.95,
+    "tax": 1.26,
+    "tip": 2.51,
+    "total": 17.72,
+    "per_person": 17.72,
+    "budget": 20.0,
+    "left": 2.28,
+    "over": 0.0
+   },
+   "over_budget": false
+  },
+  {
+   "label": "lighter",
+   "name": "Crispy Egg Rolls (4)",
+   "item_id": "i10",
+   "lines": [
+    {
+     "item_id": "i10",
+     "name": "Crispy Egg Rolls (4)",
+     "qty": 1,
+     "price": 7.95,
+     "line_total": 7.95,
+     "kind": "starter",
+     "size": null,
+     "status": "ASK",
+     "choose": null,
+     "for": "each"
+    }
+   ],
+   "math": {
+    "subtotal": 7.95,
+    "tax": 0.72,
+    "tip": 1.43,
+    "total": 10.1,
+    "per_person": 10.1,
+    "budget": 20.0,
+    "left": 9.9,
+    "over": 0.0
+   },
+   "over_budget": false
+  }
+ ],
+ "nothing_fits": false,
+ "traps": [
+  {
+   "kind": "unreadable price",
+   "item": "Fresh Coconut",
+   "item_id": "i14",
+   "detail": "Couldn't read the price for Fresh Coconut; ask.",
+   "key": "Fresh Coconut",
+   "amount": null,
+   "relevant": false
+  }
+ ],
+ "ask_server": [
+  {
+   "q": "How spicy is the Lemongrass Tofu Banh Mi? Can they leave the jalapeños off?",
+   "keys": [
+    "jalapeño"
+   ],
+   "required": true,
+   "why": "not spicy",
+   "allergy": false
+  }
+ ],
+ "fine_print": {
+  "service_pct": null,
+  "service_party_min": null,
+  "service_applies": false,
+  "card_fee_pct": null,
+  "cash_only": false,
+  "tax_included": false,
+  "lines": []
+ },
+ "notes": [],
+ "warnings": [
+  "Prices couldn't be read for: Fresh Coconut"
+ ]
+}
