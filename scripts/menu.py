@@ -1391,6 +1391,86 @@ def digest(p):
     return "\n".join(L)
 
 
+# ---------- export: what to say to the server ----------
+
+def diet_confirm_q(d, joined):
+    """A plain confirming question for a diet the plan raised no question about. Always a question, never a claim."""
+    if d["key"] == "halal":
+        return f"Is the {joined} halal?"
+    if d["key"] == "low-spice":
+        return f"How spicy is the {joined}, and can it be made mild?"
+    return f"Can you confirm there's no {d['term']} in the {joined}?"
+
+
+def order_txt(p):
+    """Plain lines to read to the server: questions first (if any allergy or diet was given), then the order with prices,
+    then the expected total after tax and tip exactly as the plan computed it. It never says a dish is free of anything."""
+    cur, s = p["currency"], p["settings"]
+    L = [f"ORDER SCRIPT: {p['restaurant'] or 'this restaurant'}"]
+    who = f"{s['people']} {'person' if s['people'] == 1 else 'people'}"
+    diets = ", ".join(d["label"] for d in s["diets"])
+    budget = f"budget {money(s['budget_total'], cur)} all in" if s["budget_total"] is not None else "no budget given"
+    L.append(f"For {who}" + (f", {diets}" if diets else "") + f", {budget}.")
+    L.append("")
+    pick = p["pick"]
+    if not pick:
+        L.append("1. ASK THE SERVER:")
+        L.append("   Nothing on this menu fits the diet as written.")
+        L.append(f'   - "Is there anything the kitchen can make that works for {diets or "me"}?"')
+        L.append("")
+        return "\n".join(L) + "\n"
+    if s["diets"]:
+        qs = [q for q in p["ask_server"] if q["required"]]
+        names = [l["name"] for l in pick["lines"]]
+        joined = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " or " + names[-1]
+        covered = {q["why"] for q in qs}
+        extra = [diet_confirm_q(d, joined) for d in s["diets"] if d["label"] not in covered and not d["allergy"]]
+        L.append("1. BEFORE YOU ORDER, ASK:")
+        if any(d["allergy"] for d in s["diets"]):
+            L.append("   Tell the server about the allergy first, then ask:")
+        for q in qs:
+            L.append(f'   - "{q["q"]}"')
+        for q in extra:
+            L.append(f'   - "{q}"')
+        L.append("   Order only if the answers are what you need. Only the kitchen can confirm what's in a dish.")
+        L.append("")
+        step = 2
+    else:
+        step = 1
+    L.append(f"{step}. THEN ORDER:")
+    for l in pick["lines"]:
+        size = f" ({l['size']})" if l.get("size") else ""
+        choose = f", with {l['choose']}" if l.get("choose") else ""
+        table = " for the table" if l.get("for") == "table" and s["people"] > 1 else ""
+        if l["qty"] > 1:
+            L.append(f'   - "{l["qty"]} of the {l["name"]}{size}{choose}, please." ({money(l["price"], cur)} each = {money(l["line_total"], cur)})')
+        else:
+            L.append(f'   - "The {l["name"]}{size}{choose}{table}, please." ({money(l["price"], cur)})')
+    L.append("")
+    m = pick["math"]
+    L.append(f"{step + 1}. EXPECTED TOTAL:")
+    L.append(f"   Subtotal {money(m['subtotal'], cur)} + tax {money(m['tax'], cur)} ({s['tax_pct']:g}%) + tip {money(m['tip'], cur)} "
+             f"({s['tip_pct']:g}% on the pre-tax subtotal) = {money(m['total'], cur)}")
+    if s["people"] > 1:
+        L.append(f"   That's {money(m['per_person'], cur)} per person.")
+    if m.get("budget") is not None:
+        L.append(f"   Over the budget by {money(m['over'], cur)}." if pick["over_budget"] else f"   {money(m['left'], cur)} left of the budget.")
+    if s.get("tip_note"):
+        L.append(f"   {s['tip_note']} Don't tip on top of it.")
+    if p["backups"]:
+        L.append("")
+        L.append(f"{step + 2}. IF THEY'RE OUT OF IT:")
+        for b in p["backups"]:
+            bl = b["lines"][0]
+            q = f"{bl['qty']} of the " if bl["qty"] > 1 else "the "
+            L.append(f'   - "{q[0].upper() + q[1:]}{bl["name"]} instead." ({b["label"]}, total {money(b["math"]["total"], cur)})')
+        if any(d["allergy"] for d in s["diets"]):
+            L.append("   Ask the same allergy question about a backup before you switch.")
+    L.append("")
+    L.append("Prices are as printed on the menu; the check can differ. Tax and tip are estimates.")
+    return "\n".join(L) + "\n"
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("menu", nargs="?", help="menu text file (- for stdin)")
@@ -1446,8 +1526,11 @@ def main(argv=None):
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(p, indent=1, ensure_ascii=False), encoding="utf-8")
+    export = out.parent / "order.txt"
+    export.write_text(order_txt(p), encoding="utf-8")
     print(digest(p))
     print(f"Saved {out}")
+    print(f"Export: {export}")
     return 0
 
 

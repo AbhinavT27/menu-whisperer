@@ -156,11 +156,12 @@ TELL = re.compile(r"\b(?:tell|let|warn|remind|mention (?:it )?to)\s+(?:your |the
 
 
 CHECKER_LINE = re.compile(r"^\W*CHECKER:", re.I)
+SAVED_LINE = re.compile(r"^\W*\U0001F4CE")  # the closing "📎 Saved: .menu/order.txt ..." line doesn't count toward the word limit
 
 
 def word_count(text):
-    """Words a person reads: tokens with a letter or digit. Skips a 'CHECKER:' line and bare markup like '-' or '**🍽️'."""
-    body = "\n".join(l for l in text.splitlines() if not CHECKER_LINE.match(l))
+    """Words a person reads: tokens with a letter or digit. Skips a 'CHECKER:' line, the 📎 export line and bare markup like '-' or '**🍽️'."""
+    body = "\n".join(l for l in text.splitlines() if not CHECKER_LINE.match(l) and not SAVED_LINE.match(l))
     return sum(1 for t in re.findall(r"\S+", body) if re.search(r"[A-Za-z0-9]", t))
 
 

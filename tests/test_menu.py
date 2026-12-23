@@ -301,6 +301,56 @@ class TestChecker(unittest.TestCase):
         self.assertFalse(any("halal" in x for x in check_menu.check(GOOD_DEMO.replace("Staff pick,", "Pork-free, but that isn't the same as halal."), p)))
 
 
+class TestOrderExport(unittest.TestCase):
+    def test_demo_writes_order_script(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "menu.py"), "--demo"], cwd=d, capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(r.stdout.strip().splitlines()[-1], "Export: .menu/order.txt")
+            p = json.loads((Path(d) / ".menu" / "plan.json").read_text())
+            txt = (Path(d) / ".menu" / "order.txt").read_text(encoding="utf-8")
+        m = p["pick"]["math"]
+        for l in p["pick"]["lines"]:
+            self.assertIn(l["name"], txt)
+            self.assertIn(menu.money(l["price"]), txt)
+        self.assertIn(f"Subtotal {menu.money(m['subtotal'])} + tax {menu.money(m['tax'])} (9%) + tip {menu.money(m['tip'])}", txt)
+        self.assertIn(f"= {menu.money(m['total'])}", txt)
+        # a diet was given, so a confirming question comes before the order
+        self.assertLess(txt.index("BEFORE YOU ORDER, ASK"), txt.index("THEN ORDER"))
+        self.assertIn("Can you confirm there's no meat in the Mushroom & Poblano", txt)
+
+    def test_allergy_script_asks_and_never_claims(self):
+        p = menu.plan(RAMEN, budget=60, people=2, total_budget=True, diets=["peanut allergy"])
+        txt = menu.order_txt(p)
+        allergy_q = next(q["q"] for q in p["ask_server"] if q["allergy"])
+        self.assertIn(f'"{allergy_q}"', txt)
+        self.assertIn("Tell the server about the allergy first", txt)
+        self.assertLess(txt.index(allergy_q), txt.index("THEN ORDER"))
+        rx = check_menu.safe_claim_rx(p)
+        for line in txt.splitlines():
+            if "?" not in line:
+                self.assertIsNone(rx.search(line), line)
+        self.assertNotRegex(txt.lower(), r"peanut[- ]free|safe for|safe to eat")
+        self.assertIn(menu.money(p["pick"]["math"]["total"]), txt)
+        self.assertIn("Don't tip on top", txt)  # the menu's service charge is the tip
+
+    def test_no_diet_no_questions_and_nothing_fits(self):
+        txt = menu.order_txt(menu.plan(TACO, budget=25))
+        self.assertNotIn("BEFORE YOU ORDER", txt)
+        self.assertTrue(txt.splitlines()[3].startswith("1. THEN ORDER"))
+        p = menu.plan("Grill\nBurger 12.00\nSteak 25.00\nChicken wings 10.00\nPork chop 18.00\n", diets=["vegetarian"])
+        self.assertTrue(p["nothing_fits"])
+        txt = menu.order_txt(p)
+        self.assertIn("Nothing on this menu fits", txt)
+        self.assertNotIn("THEN ORDER", txt)
+
+    def test_checker_allows_saved_line(self):
+        p = demo_plan()
+        line = "\n📎 Saved: .menu/order.txt (what to say to the server: the questions, the order with prices, and the $16.51 total)\n"
+        self.assertEqual(check_menu.check(GOOD_DEMO + line, p), [])
+        self.assertEqual(check_menu.word_count(GOOD_DEMO + line), check_menu.word_count(GOOD_DEMO))
+
+
 class TestRecordedRuns(unittest.TestCase):
     def test_every_recorded_run_passes_checker(self):
         runs = sorted((ROOT / "tests" / "runs").glob("*.md"))

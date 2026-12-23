@@ -69,6 +69,8 @@ The plan's `ask_server` questions, word for word, in quotes. The allergy questio
 **🔁 Backups**
 The plan's two backups, each labelled (Cheaper / Splurge / Also good / Lighter) with its price and the all-in total. One short note if it needs checking.
 
+End the reply with one line (not counted in the 180 words) naming the export the script saved: `📎 Saved: .menu/order.txt (what to say to the server: the questions first, the order with prices, the expected total)`.
+
 If a shell is available, check the reply before showing it:
 
 ```bash

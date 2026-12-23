@@ -58,6 +58,7 @@ two of us, $60 total, one has a peanut allergy
 - **🪤 Traps:** the menu tricks that touch your order first: market price, add-ons, sharing sizes, sides not included, combos that cost more than their parts, service charges and card fees.
 - **🙋 Ask your server:** the exact questions, in quotes. Always one for every allergy.
 - **🔁 Backups:** a cheaper pick and a splurge, each with its all-in total.
+- **📎 An order script** (`.menu/order.txt`): what to say to the server in plain lines: the allergy or diet questions first, the order with prices, and the expected total after tax and tip.
 
 ## Examples
 
